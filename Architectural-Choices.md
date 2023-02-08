@@ -2,7 +2,7 @@
 ![](https://github.com/frlundst/IV1201-Design-of-Global-Applications/blob/main/wiki/architecture.jpeg)
 
 # Backend
-
+All of the endpoint calls will be made to the API Gateway for security reasons. The gateway will handle all of the tokens, authorize and grant access or deny access to certain endpoints.
 
 # Database
 Having multiple databases for each service could in our case become a problem since a lot of database queries requires the "JOIN" command. 

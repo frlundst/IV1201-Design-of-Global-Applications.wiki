@@ -10,8 +10,9 @@ Final iteration, cut down on some of the bloat that were present in the second i
 
 # Frontend
 Architectural choices for the frontend.
+
 ## Internalization
-We have decides to use text codes for all text on the website. To these text codes we can add any language.
+We have decides to use text codes for all text on the website. To these text codes we can add any language, allowing for an ease of coding when considering would be users that cannot speak english or swedish and/or prefer another language
 
 # Backend
 All of the endpoint calls will be made to the API Gateway for security reasons. The gateway will handle all of the tokens, authorize and grant access or deny access to certain endpoints. All of the internal communication between the API gateway and other microservices will be made through Apache Kafka which makes a message queue for all microservice-calls.

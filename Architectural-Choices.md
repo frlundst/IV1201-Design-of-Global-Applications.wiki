@@ -5,7 +5,7 @@ First iteration of the architectural diagram
 Second iteration,expanding in depth on the different services and what needed to be done with them.
 ![](https://cdn.discordapp.com/attachments/1067022052273430579/1075435588385255534/IV1201_-_architecture2.jpeg)
 
-Final iteration,
+Final iteration, cut down on some of the bloat that were present in the second iteration and reduced the functions to entities.
 ![](https://cdn.discordapp.com/attachments/973339575990767656/1083119518013988944/IV1201_-_Architecture.jpeg)
 
 # Frontend

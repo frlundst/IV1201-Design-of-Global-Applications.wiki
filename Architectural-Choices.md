@@ -2,11 +2,11 @@
 First iteration of the architectural diagram
 ![](https://github.com/frlundst/IV1201-Design-of-Global-Applications/blob/main/wiki/architecture.jpeg)
 
-Second iteration
+Second iteration,expanding in depth on the different services and what needed to be done with them.
 ![](https://cdn.discordapp.com/attachments/1067022052273430579/1075435588385255534/IV1201_-_architecture2.jpeg)
 
-Final iteration
-![](https://cdn.discordapp.com/attachments/1067022052273430579/1075435588385255534/IV1201_-_architecture2.jpeg)
+Final iteration,
+![](https://cdn.discordapp.com/attachments/973339575990767656/1083119518013988944/IV1201_-_Architecture.jpeg)
 
 # Frontend
 Architectural choices for the frontend.

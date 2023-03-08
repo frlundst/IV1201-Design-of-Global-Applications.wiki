@@ -1,6 +1,9 @@
 # Overview
-First iteration of the acrhitectural diagram
+First iteration of the architectural diagram
 ![](https://github.com/frlundst/IV1201-Design-of-Global-Applications/blob/main/wiki/architecture.jpeg)
+
+Second iteration
+![](https://cdn.discordapp.com/attachments/1067022052273430579/1075435588385255534/IV1201_-_architecture2.jpeg)
 
 # Frontend
 Architectural choices for the frontend.

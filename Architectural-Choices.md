@@ -9,7 +9,7 @@ Final iteration, cut down on some of the bloat that were present in the second i
 ![](https://cdn.discordapp.com/attachments/973339575990767656/1083119518013988944/IV1201_-_Architecture.jpeg)
 
 # Frontend
-Architectural choices for the frontend.
+We decided to make use of Mui for our frontend code, a decision made around the fact that we had previously used similar React components to code webapps. Mui was thus chosen mainly because the group wanted to try it out after hearing good things about the react Component.
 
 ## Internalization
 We have decides to use text codes for all text on the website. To these text codes we can add any language, allowing for an ease of coding when considering would be users that cannot speak english or swedish and/or prefer another language

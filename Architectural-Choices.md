@@ -38,3 +38,5 @@ Having multiple databases for each service could in our case become a problem si
 Creating multiple databases would be ideal if the project was a lot bigger where a lot of tables would not be related with foreign keys. We have decided to only use one database instead for all of the services.
 
 The initial database from the customer did not include any application table. The group decided to make an application table related to a person with a status column since the customer required to be able to change status of an application.
+
+We have tried to make as little changes as possible since we needed to migrate all of the critical data from the last application. This migration turned out to go great with translating the data to csv files and importing it to the new database.

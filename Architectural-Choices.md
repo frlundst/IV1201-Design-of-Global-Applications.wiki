@@ -24,7 +24,14 @@ We decided to make use of Mui for our frontend code, a decision made around the 
 We have decides to use text codes for all text on the website. To these text codes we can add any language, allowing for an ease of coding when considering would be users that cannot speak english or swedish and/or prefer another language
 
 # Backend
+
+## Microservice Architecture
 All of the endpoint calls will be made to the API Gateway for security reasons. The gateway will handle all of the tokens, authorize and grant access or deny access to certain endpoints. All of the internal communication between the API gateway and other microservices will be made through Apache Kafka which makes a message queue for all microservice-calls.
+
+We later realised this architecture was not suitable due to the simplicity of the project. Having a database where all of the tables have a relational is impbossible to build in a microservices architecture without NoSQL. We realised all this half-way through the project. This could have been avoided with some more research. We had already made the API Gateway, Competence and Application microservices.
+
+## Monolithic Architecture
+We have changed to an old fashioned monolithic architecture. We decided to just keep the gateway and move all of the enteties and controllers from the other microservices into the gateway service. This way there was actually no extra work for changing the architecture.
 
 # Database
 Having multiple databases for each service could in our case become a problem since a lot of database queries requires the "JOIN" command. 

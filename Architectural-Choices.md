@@ -36,3 +36,5 @@ We have changed to an old fashioned monolithic architecture. We decided to just 
 # Database
 Having multiple databases for each service could in our case become a problem since a lot of database queries requires the "JOIN" command. 
 Creating multiple databases would be ideal if the project was a lot bigger where a lot of tables would not be related with foreign keys. We have decided to only use one database instead for all of the services.
+
+The initial database from the customer did not include any application table. The group decided to make an application table related to a person with a status column since the customer required to be able to change status of an application.

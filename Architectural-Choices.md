@@ -39,6 +39,8 @@ So in the end, the reason for changing architecture is a combination of time, co
 ## Monolithic Architecture
 We have changed to an old fashioned monolithic architecture. We decided to just keep the gateway and move all of the enteties and controllers from the other microservices into the gateway service. This way there was actually no extra work for changing the architecture.
 
+We have changed due to time, costs and the size of the project.
+
 # Database
 Having multiple databases for each service could in our case become a problem since a lot of database queries requires the "JOIN" command. 
 Creating multiple databases would be ideal if the project was a lot bigger where a lot of tables would not be related with foreign keys. We have decided to only use one database instead for all of the services.

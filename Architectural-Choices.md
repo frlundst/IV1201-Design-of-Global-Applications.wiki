@@ -30,6 +30,8 @@ All of the endpoint calls will be made to the API Gateway for security reasons. 
 
 We later realised this architecture was not suitable due to the simplicity of the project. Having a database where all of the tables have a relational is impbossible to build in a microservices architecture without NoSQL. We realised all this half-way through the project. This could have been avoided with some more research. We had already made the API Gateway, Competence and Application microservices.
 
+Another reason for the change is that the costs for the microservice architecture is significally higher than a monolithic architecture. You need a webapp for each microservice which is vwer costly. Another reason if you have a relational database like us, you need to convert it using a document database / NoSQL. Document databases tend to be much more costly than a standard MySQL database (if you look at the products offered by Azure). A load balancer, the service balancing all of the http requests/responses is also a very costly service due to its complexity. It is also costly when looking at time. To set up all of the deployments for each microservice takes a lot of time but also managing all of the applications and databases.
+
 ## Monolithic Architecture
 We have changed to an old fashioned monolithic architecture. We decided to just keep the gateway and move all of the enteties and controllers from the other microservices into the gateway service. This way there was actually no extra work for changing the architecture.
 

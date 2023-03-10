@@ -32,6 +32,10 @@ We later realised this architecture was not suitable due to the simplicity of th
 
 Another reason for the change is that the costs for the microservice architecture is significally higher than a monolithic architecture. You need a webapp for each microservice which is vwer costly. Another reason if you have a relational database like us, you need to convert it using a document database / NoSQL. Document databases tend to be much more costly than a standard MySQL database (if you look at the products offered by Azure). A load balancer, the service balancing all of the http requests/responses is also a very costly service due to its complexity. It is also costly when looking at time. To set up all of the deployments for each microservice takes a lot of time but also managing all of the applications and databases.
 
+Although microservices is only time consuming in the beginning when setting up all of the applications, databases and CI/CD-pipelines. When all of this is done you get a very scalable whole application. In our use cases there is a thought of making a mobile application of the recruitment system later. The scalability the microservice is in this case very prefferable.
+
+So in the end, the reason for changing architecture is a combination of time, costs but also the size of the project. We felt that the project was a bit too small for making a microservice architecture.
+
 ## Monolithic Architecture
 We have changed to an old fashioned monolithic architecture. We decided to just keep the gateway and move all of the enteties and controllers from the other microservices into the gateway service. This way there was actually no extra work for changing the architecture.
 

@@ -8,15 +8,6 @@ Second iteration,expanding in depth on the different services and what needed to
 Final iteration, cut down on some of the bloat that were present in the second iteration and reduced the functions to entities. (We did not end up using this architecture anyway, but it is maybe useful to show)
 ![](https://cdn.discordapp.com/attachments/973339575990767656/1083119518013988944/IV1201_-_Architecture.jpeg)
 
-
-Additionally the group made use of asta to do additional models for more in depth code architecture, these could not be used eventually due to the asta license expiring.
-
-First iteration of asta diagram
-![](https://cdn.discordapp.com/attachments/973339575990767656/1083427524559773736/image.jpg)
-
-with the second one being more in line with the lucidchart diagram.
-![](https://cdn.discordapp.com/attachments/973339575990767656/1083429639084589146/image_1_1.jpg)
-
 # Frontend
 We decided to make use of Mui for our frontend code, a decision made around the fact that we had previously used similar React components to code webapps. Mui was thus chosen mainly because the group wanted to try it out after hearing good things about the react Component.
 

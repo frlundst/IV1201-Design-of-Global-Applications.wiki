@@ -6,7 +6,7 @@ Second iteration,expanding in depth on the different services and what needed to
 ![](https://cdn.discordapp.com/attachments/1067022052273430579/1075435588385255534/IV1201_-_architecture2.jpeg)
 
 Final iteration, cut down on some of the bloat that were present in the second iteration and reduced the functions to entities. (We did not end up using this architecture anyway, but it is maybe useful to show)
-![](https://cdn.discordapp.com/attachments/973339575990767656/1083119518013988944/IV1201_-_Architecture.jpeg)
+![](https://cdn.discordapp.com/attachments/973339575990767656/1087075238623326239/IV1201_-_Architecture_1.jpeg)
 
 # Frontend
 We decided to make use of Mui for our frontend code, a decision made around the fact that we had previously used similar React components to code webapps. Mui was thus chosen mainly because the group wanted to try it out after hearing good things about the react Component.
